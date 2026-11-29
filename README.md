@@ -1,4 +1,22 @@
-# Carpool app
+# 🚗 Office Carpool & Fuel-Cost Coordinator
+
+> **Colleagues commuting along similar routes** lack a structured way to coordinate shared rides, leading to **unfair driver rotations, awkward fuel-cost splitting, and high daily commuting expenses**.
+
+## 📌 Project Overview
+
+Informal workplace carpools often start with good intentions in group chats, but they quickly break down under manual administration. Tracking whose turn it is to drive, adjusting for weekends and public holidays, and calculating fair fuel contributions rely on ad-hoc spreadsheets or mental math—creating scheduling confusion and financial friction among coworkers.
+
+This application replaces scattered messages with a single source of truth for daily commuters. It automates weekly driver assignments, calculates transparent fuel-cost splits, and keeps ride schedules accurate without manual overhead.
+
+### Core Problems Solved
+
+| **Driver Rotations** | Manual tracking that breaks down around weekends, public holidays, and leave days. | Automated weekly rotation logic that skips non-working days and handles schedule adjustments. |
+| **Schedule Visibility** | Buried messages about pickup times, cancellations, or past rides. | Clean, up-to-date schedule view with automatic cleanup of expired rides. |
+
+### Target Audience
+
+- **Daily Office Commuters:** Colleagues traveling to the same office or business district who want a reliable, low-admin carpool arrangement.
+- **Small Commute Groups:** Fixed teams of rotating drivers and passengers looking for transparent cost-sharing without spreadsheet maintenance.
 
 ## Run the app
 
@@ -39,53 +57,3 @@ flet run
 ```
 
 Might take a while to run on the first try, but everything should run smoothly going forward
-
-## Build the app
-
-### Android
-
-```bash
-flet build apk -v
-```
-
-For more details on building and signing `.apk` or `.aab`, refer to the [Android Packaging Guide](https://flet.dev/docs/publish/android/).
-
-### iOS
-
-```bash
-flet build ipa -v
-```
-
-For more details on building and signing `.ipa`, refer to the [iOS Packaging Guide](https://flet.dev/docs/publish/ios/).
-
-### macOS
-
-```bash
-flet build macos -v
-```
-
-For more details on building macOS package, refer to the [macOS Packaging Guide](https://flet.dev/docs/publish/macos/).
-
-### Linux
-
-```bash
-flet build linux -v
-```
-
-For more details on building Linux package, refer to the [Linux Packaging Guide](https://flet.dev/docs/publish/linux/).
-
-### Windows
-
-```bash
-flet build windows -v
-```
-
-For more details on building Windows package, refer to the [Windows Packaging Guide](https://flet.dev/docs/publish/windows/).
-
-### Web
-
-```bash
-flet build web -v
-```
-
-For more details on building Web app, refer to the [Web Packaging Guide](https://flet.dev/docs/publish/web/).

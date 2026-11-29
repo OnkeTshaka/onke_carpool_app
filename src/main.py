@@ -5,7 +5,7 @@ from storage import CarpoolManager
 
 
 def main(page: ft.Page):
-    page.title = "UniRide — Campus & Commuter Carpool"
+    page.title = "UniRide"
     page.theme_mode = ft.ThemeMode.LIGHT
     page.theme = ft.Theme(color_scheme_seed=ft.Colors.TEAL)
     page.window.width = 460
@@ -140,7 +140,7 @@ def main(page: ft.Page):
         def switch_user_dialog(e):
             name_field = ft.TextField(label="Your Display Name", value=state["current_user"])
 
-            def save_user(_):
+            def save_user(e):
                 if name_field.value.strip():
                     state["current_user"] = name_field.value.strip()
                     page.pop_dialog()
@@ -151,7 +151,7 @@ def main(page: ft.Page):
                     title=ft.Text("Switch Active User"),
                     content=name_field,
                     actions=[
-                        ft.TextButton("Cancel", on_click=lambda _: page.pop_dialog()),
+                        ft.TextButton("Cancel", on_click=lambda e: page.pop_dialog()),
                         ft.FilledButton("Save", on_click=save_user),
                     ],
                 )
