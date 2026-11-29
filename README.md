@@ -18,6 +18,10 @@ This application replaces scattered messages with a single source of truth for d
 - **Daily Office Commuters:** Colleagues traveling to the same office or business district who want a reliable, low-admin carpool arrangement.
 - **Small Commute Groups:** Fixed teams of rotating drivers and passengers looking for transparent cost-sharing without spreadsheet maintenance.
 
+### Demo
+
+![Demo](./src/assets/demo.gif)
+
 ## Run the app
 
 ### Set up python environment
